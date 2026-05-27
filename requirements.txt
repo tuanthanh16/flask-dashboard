@@ -3,3 +3,5 @@ Flask-SQLAlchemy
 Flask-Migrate
 SQLAlchemy
 gunicorn
+click
+Faker
